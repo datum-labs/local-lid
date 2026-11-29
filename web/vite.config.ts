@@ -19,7 +19,7 @@ export default defineConfig({
     chunkSizeWarningLimit: 4096,
   },
   server: {
-    // `bun run dev` against `local-lid serve` on its default port.
+    // `npm run dev` against `local-lid serve` on its default port.
     proxy: { '/api': 'http://127.0.0.1:47790' },
   },
 });

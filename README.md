@@ -28,14 +28,14 @@ Hover a tab to see what it means. Each section also has a one-line explanation.
 ## Requirements
 
 - **A running Connect daemon, enrolled in a project.** That's `datumctl connect up` with the Connect plugin. Local Lid reads the daemon's setup token from its state directory, so run Local Lid as the same user as the daemon.
-- **To build from source:** Go 1.25+ and [Bun](https://bun.sh) (for the web UI).
+- **To build from source:** Go 1.25+ and Node 24+ with npm (for the web UI).
 - **Platforms:** tested on Linux (including WSL2). It builds on macOS and Windows but hasn't been tested against a daemon there.
 
 ## Install
 
 ```sh
 git clone https://github.com/datum-labs/local-lid.git && cd local-lid
-cd web && bun install && bun run build && cd ..
+cd web && npm ci && npm run build && cd ..
 go build -o datumctl-local-lid .
 ```
 
@@ -207,8 +207,8 @@ Local Lid can see your traffic and change your services, so it's built to stay l
 ## Development
 
 ```sh
-cd web && bun run dev          # UI on Vite, proxying /api to a running `serve` on :47790
-cd web && bun run typecheck
+cd web && npm run dev          # UI on Vite, proxying /api to a running `serve` on :47790
+cd web && npm run typecheck
 go vet ./... && go test ./...  # unit tests for the inspector, local store and Host check
 ```
 

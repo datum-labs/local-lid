@@ -1,4 +1,4 @@
-// Package web embeds the built React dashboard (web/dist, made by `bun run build`).
+// Package web embeds the built React dashboard (web/dist, made by `npm run build`).
 package web
 
 import (
