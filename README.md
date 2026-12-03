@@ -28,7 +28,7 @@ Hover a tab to see what it means. Each section also has a one-line explanation.
 ## Requirements
 
 - **A running Connect daemon, enrolled in a project.** That's `datumctl connect up` with the Connect plugin. Local Lid reads the daemon's setup token from its state directory, so run Local Lid as the same user as the daemon.
-- **To build from source:** Go 1.25+ and Node 24+ with npm (for the web UI).
+- **To build from source:** Go 1.25+, and npm with Node 22.22.2+, 24.15.0+ or 26+ (for the web UI). Node 23 and 25 are not supported, and `npm ci` refuses to install on them.
 - **Platforms:** tested on Linux (including WSL2). It builds on macOS and Windows but hasn't been tested against a daemon there.
 
 ## Install
